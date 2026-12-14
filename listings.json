@@ -11,22 +11,24 @@
     ]
   },
   {
-    "listing": "/forschung.html",
+    "listing": "/publikationen.html",
     "items": [
-      "/forschung/2027_Scoping Review Sprachsensible Pflegebildung/index.html",
-      "/forschung/2026_Coping bei Delir Mixed Method Review/index.html",
-      "/forschung/2026_Verzweigungsszenarien in der Pflegepädagogik/index.html",
-      "/forschung/2026_Toolbox Interprofessionelle Edukation/index.html",
-      "/forschung/2026_Family Voice Systematic Review/index.html",
-      "/forschung/2026_Risikofaktoren und Prävention des Delirs/index.html",
-      "/forschung/2025_VR Delir Training/index.html",
-      "/forschung/2025_Sprachkompetenz zwischen Gesetz und Praxis/index.html",
-      "/forschung/2025_KI und die Macht der Bilder/index.html",
-      "/forschung/2025_WDAD-Subanalyse ICU DACH 2023/index.html",
-      "/forschung/2025_WDAD-Subanalyse Allgemein DACH 2023/index.html",
-      "/forschung/2024_Interprofessionelles Delirmanagement/index.html",
-      "/forschung/2023_Validation bei Menschen mit Demenz/index.html",
-      "/forschung/2022_Praktische Prüfungen unter Simulationsbedingungen/index.html"
+      "/publikationen/2027_Scoping Review Sprachsensible Pflegebildung/index.html",
+      "/publikationen/2026_KI in der Pflege/index.html",
+      "/publikationen/2026_Human in the Loop/index.html",
+      "/publikationen/2026_Coping bei Delir Mixed Method Review/index.html",
+      "/publikationen/2026_Verzweigungsszenarien in der Pflegepädagogik/index.html",
+      "/publikationen/2026_Toolbox Interprofessionelle Edukation/index.html",
+      "/publikationen/2026_Family Voice Systematic Review/index.html",
+      "/publikationen/2026_Risikofaktoren und Prävention des Delirs/index.html",
+      "/publikationen/2025_VR Delir Training/index.html",
+      "/publikationen/2025_Sprachkompetenz zwischen Gesetz und Praxis/index.html",
+      "/publikationen/2025_KI und die Macht der Bilder/index.html",
+      "/publikationen/2025_WDAD-Subanalyse ICU DACH 2023/index.html",
+      "/publikationen/2025_WDAD-Subanalyse Allgemein DACH 2023/index.html",
+      "/publikationen/2024_Interprofessionelles Delirmanagement/index.html",
+      "/publikationen/2023_Validation bei Menschen mit Demenz/index.html",
+      "/publikationen/2022_Praktische Prüfungen unter Simulationsbedingungen/index.html"
     ]
   }
 ]

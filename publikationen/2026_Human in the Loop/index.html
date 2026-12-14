@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Konzeptioneller Beitrag dazu, an welcher Stelle Pflegefachpersonen in KI-gestützte Arbeitsabläufe eingebunden sind und warum dasselbe System Kompetenz stärken oder abbauen kann.">
+
+<title>Wer ist eigentlich im ‘Loop’? – Florian Schimböck</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-655fff6ee73eb5d0a0df6ce20f1ce51b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+
+
+<meta property="og:title" content="Wer ist eigentlich im ‘Loop’? – Florian Schimböck">
+<meta property="og:description" content="Konzeptioneller Beitrag dazu, an welcher Stelle Pflegefachpersonen in KI-gestützte Arbeitsabläufe eingebunden sind und warum dasselbe System Kompetenz stärken oder abbauen kann.">
+<meta property="og:image" content="https://florianschimboeck.com/publikationen/2026_Human in the Loop/2026-hitl.png">
+<meta property="og:site_name" content="Florian Schimböck">
+<meta property="og:image:height" content="933">
+<meta property="og:image:width" content="703">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-dunkel.png" alt="" class="navbar-logo light-content">
+    <img src="../../logo-dunkel.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Florian Schimböck</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Suchen"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navigation umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../publikationen.html"> <i class="bi bi-journal-text" role="img">
+</i> 
+<span class="menu-text">Publikationen</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../vorträge.html"> <i class="bi bi-file-earmark-easel" role="img">
+</i> 
+<span class="menu-text">Vorträge</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../netzwerk.html"> <i class="bi bi-map" role="img">
+</i> 
+<span class="menu-text">Netzwerk</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../ressourcen.html"> <i class="bi bi-file-zip" role="img">
+</i> 
+<span class="menu-text">Ressourcen</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../cv.html"> <i class="bi bi-file-person" role="img">
+</i> 
+<span class="menu-text">Lebenslauf</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <div id="quarto-announcement" data-announcement-id="1d5dbfce71b4d80c6b0a1bac6d605080" class="alert alert-primary hidden"><i class="bi bi-gift-fill quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Ho ho ho:</strong> Frohe Weihnachten und einen guten Rutsch ins neue Jahr!</p>
+</div></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhalt</h2>
+   
+  <ul>
+  <li><a href="#hintergrund" id="toc-hintergrund" class="nav-link active" data-scroll-target="#hintergrund">Hintergrund</a></li>
+  <li><a href="#ziel" id="toc-ziel" class="nav-link" data-scroll-target="#ziel">Ziel</a></li>
+  <li><a href="#methodik" id="toc-methodik" class="nav-link" data-scroll-target="#methodik">Methodik</a></li>
+  <li><a href="#ergebnisse" id="toc-ergebnisse" class="nav-link" data-scroll-target="#ergebnisse">Ergebnisse</a></li>
+  <li><a href="#diskussion" id="toc-diskussion" class="nav-link" data-scroll-target="#diskussion">Diskussion</a></li>
+  <li><a href="#schlussfolgerung" id="toc-schlussfolgerung" class="nav-link" data-scroll-target="#schlussfolgerung">Schlussfolgerung</a></li>
+  <li><a href="#publikation" id="toc-publikation" class="nav-link" data-scroll-target="#publikation">Publikation</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+<div id="reading-progress"></div>
+
+<script>
+
+  window.addEventListener('scroll', function () {
+
+    const el  = document.getElementById('reading-progress');
+
+    const scrollTop    = window.scrollY;
+
+    const docHeight    = document.documentElement.scrollHeight 
+
+                         - window.innerHeight;
+
+    const progress     = (scrollTop / docHeight) * 100;
+
+    el.style.width     = progress + '%';
+
+  });
+
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Wer ist eigentlich im ‘Loop’?</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">2026</div>
+    <div class="quarto-category">Übersichtsbeitrag</div>
+    <div class="quarto-category">Künstliche Intelligenz</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Konzeptioneller Beitrag dazu, an welcher Stelle Pflegefachpersonen in KI-gestützte Arbeitsabläufe eingebunden sind und warum dasselbe System Kompetenz stärken oder abbauen kann.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Veröffentlichungsdatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">1. November 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="hintergrund" class="level3">
+<h3 class="anchored" data-anchor-id="hintergrund">Hintergrund</h3>
+<p>Künstliche Intelligenz hält Einzug in die Pflege, etwa als Vorhersagemodell, das automatisch ein erhöhtes Delirrisiko meldet. Das ist hilfreich, denn ein Rechner ermüdet nicht. Offen bleibt, was mit der eigenen Einschätzungsfähigkeit geschieht, wenn sie täglich nicht mehr gebraucht wird. Ein Risikowert beziffert eine Wahrscheinlichkeit. Die pflegerische Einschätzung fragt dagegen, welcher Faktor veränderbar ist, etwa ob ein Blasenkatheter noch indiziert ist.</p>
+<blockquote class="blockquote">
+<p>„Ob ein KI-System Kompetenz stärkt oder aushöhlt, entscheidet sich nicht am Algorithmus, sondern an seiner Einbettung in den Arbeitsablauf.”</p>
+</blockquote>
+</section>
+<section id="ziel" class="level3">
+<h3 class="anchored" data-anchor-id="ziel">Ziel</h3>
+<p>Der Beitrag verschiebt den Blick vom Nutzen der Technologie auf das Wie ihres Einsatzes. Er überträgt ein Vokabular aus der KI-Forschung auf die Pflege und leitet daraus Konsequenzen für Praxis, Wissenschaft, Bildung und Führung ab.</p>
+</section>
+<section id="methodik" class="level3">
+<h3 class="anchored" data-anchor-id="methodik">Methodik</h3>
+<p>Es handelt sich um einen konzeptionellen Fachbeitrag ohne eigene Datenerhebung. Das Vokabular (Rafner et al., 2021) wird am durchgängigen Beispiel eines KI-gestützten Delirrisikomodells veranschaulicht und mit Befunden aus der Literatur zu Warnmüdigkeit, Automatisierungsverzerrung und menschlicher Aufsicht verknüpft.</p>
+</section>
+<section id="ergebnisse" class="level3">
+<h3 class="anchored" data-anchor-id="ergebnisse">Ergebnisse</h3>
+<p><strong>Vier Konfigurationen, ein Werkzeug</strong></p>
+<ul>
+<li><strong>Human-in-the-Loop:</strong> Die Pflegefachperson gibt zuerst ihre eigene Einschätzung ein, ohne sie entsteht kein Ergebnis.</li>
+<li><strong>Human-on-the-Loop:</strong> Das System rechnet selbstständig, der Mensch bestätigt das Ergebnis vor der Übernahme.</li>
+<li><strong>Human-out-of-the-Loop:</strong> Der Wert erscheint automatisch, ohne dass ein Mensch beteiligt ist oder Handeln folgt.</li>
+<li><strong>Hybrid Intelligence:</strong> Erst nach der eigenen Einschätzung erscheinen Systemwert und Einflussfaktoren, Abweichungen verbessern den Algorithmus.</li>
+</ul>
+<p>Nur HOOTL zieht eine echte Grenze. Die übrigen Konfigurationen sind unterschiedlich starke Formen derselben Beteiligung.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Hinweis">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Hinweis
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Augmented Intelligence beschreibt vor allem die Absicht, menschliche Fähigkeiten zu erweitern, und legt keine bestimmte Form der Einbindung fest. Daneben existieren Begriffe wie Meaningful Human Control oder Human Oversight (EU AI Act). Eine gemeinsame Sprache fehlt bislang.</p>
+</div>
+</div>
+<p><strong>Folgen für die Kompetenz</strong></p>
+<p>Deskilling bezeichnet das Verkümmern ungeübter Fähigkeiten. Warnungen ohne Handlungsvorschlag werden häufig übergangen, und eine Bestätigung unter Zeitdruck wird leicht zum Abnicken.</p>
+<div class="callout callout-style-default callout-warning callout-titled" title="Deskilling ist real">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warnung</span>Deskilling ist real
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In einer Beobachtungsstudie aus der Endoskopie sank die Adenom-Entdeckungsrate nach längerer KI-Unterstützung, sobald ohne System untersucht wurde. Fehlerhafte Empfehlungen erhöhten in einem Review das Risiko falscher Entscheidungen um 26 %.</p>
+</div>
+</div>
+</section>
+<section id="diskussion" class="level3">
+<h3 class="anchored" data-anchor-id="diskussion">Diskussion</h3>
+<p>Ein Etikett wie “Human-in-the-Loop” sagt wenig über die gelebte Praxis. Wird die Prüfung zur Formalie, rutscht ein System unbemerkt in eine schwächere Konfiguration (Labelling Gap). Drei Fragen bleiben deshalb offen:</p>
+<ul>
+<li><strong>Wer gehört in den Loop?</strong> Bisher gelten meist nur Fachpersonen als Kontrollinstanz. Zu Pflegende und Angehörige besitzen jedoch Wissen, das kein System hat, etwa zu Sehhilfe, Besuchen oder Gewohnheiten.</li>
+<li><strong>Wer darf widersprechen?</strong> Aufsicht ist nur wirksam, wenn Abweichen tatsächlich möglich und abgesichert ist.</li>
+<li><strong>Wer trägt die Verantwortung,</strong> wenn ein Systemvorschlag befolgt wird und sich als falsch erweist?</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled" title="Konsequenzen">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tipp</span>Konsequenzen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Entwicklung:</strong> Die Reihenfolge der Anzeige ist eine Gestaltungsentscheidung, Abweichungen sind Information. <strong>Wissenschaft:</strong> Gleich etikettierte Systeme können verschieden konfiguriert sein. <strong>Bildung:</strong> Simulationen mit absichtlich fehlerhaften Systemvorschlägen trainieren Widerspruchskompetenz. <strong>Management:</strong> Beim Einkauf zählt, welche Konfiguration erworben wird und ob Widerspruch geschützt ist.</p>
+</div>
+</div>
+</section>
+<section id="schlussfolgerung" class="level3">
+<h3 class="anchored" data-anchor-id="schlussfolgerung">Schlussfolgerung</h3>
+<p>Dasselbe KI-System kann berufliche Kompetenz stärken oder abbauen. Entscheidend sind Einbettung und gelebte Kontrolle. Wer im Regelkreis steht und wer widersprechen darf, sollte geklärt werden, bevor KI-Systeme flächendeckend laufen. Wer die heutigen Konfigurationen unterscheiden kann, kann auch kommende, etwa agentische Systeme, einordnen.</p>
+</section>
+<section id="publikation" class="level3">
+<h3 class="anchored" data-anchor-id="publikation">Publikation</h3>
+<p><strong>Schimböck</strong>, F. &amp; Genz, K. (2026). Wer ist eigentlich im „Loop”? KI-Systeme, Kontrolle und Pflegekompetenz. <em>PFLEGE Zeitschrift</em>, 79(11), 16–19. https://doi.org/10.1007/s41906-026-3162-5</p>
+<span class="__dimensions_badge_embed__" data-doi="10.1007/s41906-026-3162-5" data-style="large_rectangle">
+</span>
+<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a></main> <!-- /main -->
+<script src="https://badge.dimensions.ai/badge.js" charset="utf-8">
+
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/florianschimboeck\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ © 2026 Florian Schimböck
+  </li>  
+</ul>
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ Made with ❤️ and Quarto
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../../impressum.html">
+<p>Impressum</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../datenschutz.html">
+<p>Datenschutzerklärung</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
