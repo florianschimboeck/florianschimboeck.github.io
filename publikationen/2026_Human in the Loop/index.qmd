@@ -1,0 +1,76 @@
+---
+title: "Wer ist eigentlich im 'Loop'?"
+date: 2026-11-01
+reading-time: true
+toc: true
+toc-location: right
+toc-title: "Inhalt"
+image: "2026-hitl.png"
+description: "Konzeptioneller Beitrag dazu, an welcher Stelle Pflegefachpersonen in KI-gestützte Arbeitsabläufe eingebunden sind und warum dasselbe System Kompetenz stärken oder abbauen kann."
+categories: [2026, Übersichtsbeitrag, Künstliche Intelligenz]
+---
+
+### Hintergrund
+
+Künstliche Intelligenz hält Einzug in die Pflege, etwa als Vorhersagemodell, das automatisch ein erhöhtes Delirrisiko meldet. Das ist hilfreich, denn ein Rechner ermüdet nicht. Offen bleibt, was mit der eigenen Einschätzungsfähigkeit geschieht, wenn sie täglich nicht mehr gebraucht wird. Ein Risikowert beziffert eine Wahrscheinlichkeit. Die pflegerische Einschätzung fragt dagegen, welcher Faktor veränderbar ist, etwa ob ein Blasenkatheter noch indiziert ist.
+
+> „Ob ein KI-System Kompetenz stärkt oder aushöhlt, entscheidet sich nicht am Algorithmus, sondern an seiner Einbettung in den Arbeitsablauf."
+
+### Ziel
+
+Der Beitrag verschiebt den Blick vom Nutzen der Technologie auf das Wie ihres Einsatzes. Er überträgt ein Vokabular aus der KI-Forschung auf die Pflege und leitet daraus Konsequenzen für Praxis, Wissenschaft, Bildung und Führung ab.
+
+### Methodik
+
+Es handelt sich um einen konzeptionellen Fachbeitrag ohne eigene Datenerhebung. Das Vokabular (Rafner et al., 2021) wird am durchgängigen Beispiel eines KI-gestützten Delirrisikomodells veranschaulicht und mit Befunden aus der Literatur zu Warnmüdigkeit, Automatisierungsverzerrung und menschlicher Aufsicht verknüpft.
+
+### Ergebnisse
+
+**Vier Konfigurationen, ein Werkzeug**
+
+- **Human-in-the-Loop:** Die Pflegefachperson gibt zuerst ihre eigene Einschätzung ein, ohne sie entsteht kein Ergebnis.
+- **Human-on-the-Loop:** Das System rechnet selbstständig, der Mensch bestätigt das Ergebnis vor der Übernahme.
+- **Human-out-of-the-Loop:** Der Wert erscheint automatisch, ohne dass ein Mensch beteiligt ist oder Handeln folgt.
+- **Hybrid Intelligence:** Erst nach der eigenen Einschätzung erscheinen Systemwert und Einflussfaktoren, Abweichungen verbessern den Algorithmus.
+
+Nur HOOTL zieht eine echte Grenze. Die übrigen Konfigurationen sind unterschiedlich starke Formen derselben Beteiligung.
+
+:::{.callout-note title="Hinweis"}
+Augmented Intelligence beschreibt vor allem die Absicht, menschliche Fähigkeiten zu erweitern, und legt keine bestimmte Form der Einbindung fest. Daneben existieren Begriffe wie Meaningful Human Control oder Human Oversight (EU AI Act). Eine gemeinsame Sprache fehlt bislang.
+:::
+
+**Folgen für die Kompetenz**
+
+Deskilling bezeichnet das Verkümmern ungeübter Fähigkeiten. Warnungen ohne Handlungsvorschlag werden häufig übergangen, und eine Bestätigung unter Zeitdruck wird leicht zum Abnicken.
+
+:::{.callout-warning title="Deskilling ist real"}
+In einer Beobachtungsstudie aus der Endoskopie sank die Adenom-Entdeckungsrate nach längerer KI-Unterstützung, sobald ohne System untersucht wurde. Fehlerhafte Empfehlungen erhöhten in einem Review das Risiko falscher Entscheidungen um 26 %.
+:::
+
+### Diskussion
+
+Ein Etikett wie "Human-in-the-Loop" sagt wenig über die gelebte Praxis. Wird die Prüfung zur Formalie, rutscht ein System unbemerkt in eine schwächere Konfiguration (Labelling Gap). Drei Fragen bleiben deshalb offen:
+
+- **Wer gehört in den Loop?** Bisher gelten meist nur Fachpersonen als Kontrollinstanz. Zu Pflegende und Angehörige besitzen jedoch Wissen, das kein System hat, etwa zu Sehhilfe, Besuchen oder Gewohnheiten.
+- **Wer darf widersprechen?** Aufsicht ist nur wirksam, wenn Abweichen tatsächlich möglich und abgesichert ist.
+- **Wer trägt die Verantwortung,** wenn ein Systemvorschlag befolgt wird und sich als falsch erweist?
+
+:::{.callout-tip title="Konsequenzen"}
+**Entwicklung:** Die Reihenfolge der Anzeige ist eine Gestaltungsentscheidung, Abweichungen sind Information. **Wissenschaft:** Gleich etikettierte Systeme können verschieden konfiguriert sein. **Bildung:** Simulationen mit absichtlich fehlerhaften Systemvorschlägen trainieren Widerspruchskompetenz. **Management:** Beim Einkauf zählt, welche Konfiguration erworben wird und ob Widerspruch geschützt ist.
+:::
+
+### Schlussfolgerung
+
+Dasselbe KI-System kann berufliche Kompetenz stärken oder abbauen. Entscheidend sind Einbettung und gelebte Kontrolle. Wer im Regelkreis steht und wer widersprechen darf, sollte geklärt werden, bevor KI-Systeme flächendeckend laufen. Wer die heutigen Konfigurationen unterscheiden kann, kann auch kommende, etwa agentische Systeme, einordnen.
+
+### Publikation
+
+**Schimböck**, F. & Genz, K. (2026). Wer ist eigentlich im „Loop"? KI-Systeme, Kontrolle und Pflegekompetenz. *PFLEGE Zeitschrift*, 79(11), 16–19. https://doi.org/10.1007/s41906-026-3162-5
+
+```{=html}
+<span class="__dimensions_badge_embed__"
+      data-doi="10.1007/s41906-026-3162-5"
+      data-style="large_rectangle">
+</span>
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+```

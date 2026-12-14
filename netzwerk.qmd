@@ -5,7 +5,7 @@ toc-location: right
 toc-title: "Inhalt"
 ---
 
-Gute Wissenschaft braucht gute Netzwerke. Seit Jahren pflege ich Kooperationen mit Institutionen in Deutschland, Österreich, Schweiz, Italien, Norwegen und Finnland — in der Forschung, in der Lehre und in der Praxis. Diese Seite gibt einen Überblick über meine wichtigsten Verbindungen und internationalen Aktivitäten.
+Gute Wissenschaft braucht gute Netzwerke. Ich pflege Kooperationen mit Institutionen in Deutschland, Österreich, Schweiz, Italien, Norwegen und Finnland — in der Forschung, in der Lehre und in der Praxis. Diese Seite gibt einen Überblick über meine wichtigsten Verbindungen und internationalen Aktivitäten.
 
 ```{r}
 #| echo: false
@@ -62,7 +62,7 @@ layout_columns(
 library(leaflet)
 
 leaflet() |>
-  addProviderTiles(providers$CartoDB.Positron) |>
+  addProviderTiles(providers$OpenStreetMap.Mapnik) |>
   setView(lng = 15, lat = 55, zoom = 3) |>
   addCircleMarkers(
     lng = 10.147, lat = 54.343,

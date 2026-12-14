@@ -1,3 +1,6 @@
+profile: 
+  default: weihnachten
+
 project:
   type: website
   resources:
@@ -9,7 +12,7 @@ website:
   announcement:
     icon: info-circle
     dismissable: false
-    content: "**Publikationshinweis:** Ein neues Scoping-Review zu sprachsensibler Pflegebildung ist erschienen."
+    content: "**Publikationshinweis:** Unser Fachbuch 'KI in der Pflege' ist bei Springer erschienen."
     type: primary
     position: below-navbar
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
@@ -18,7 +21,7 @@ website:
     logo: logo-dunkel.png
     search: true
     right:
-      - href: forschung.qmd
+      - href: publikationen.qmd
         icon: journal-text
       - href: vorträge.qmd
         icon: file-earmark-easel

@@ -1,6 +1,5 @@
 ---
 title: "Sprachsensibles Lernen und Lehren in der Pflegebildung – ein Scoping Review"
-author: "Florian Schimböck"
 date: 2027-02-01
 reading-time: true
 toc: true

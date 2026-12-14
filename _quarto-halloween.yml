@@ -1,0 +1,6 @@
+website:
+  announcement:
+    icon: cloud-moon-fill
+    dismissable: false
+    type: primary
+    content: "**Süßes oder Saures?** Beides nicht, dafür gibt es Fledermäuse, eine Spinne und eine Portion Wissenschaft."

@@ -19,6 +19,8 @@ about: # https://quarto.org/docs/websites/website-about.html
       href: https://github.com/florianschimboeck
 ---
 
+{{< include _saison.qmd >}}
+
 :::{#hero-heading}
 ```{=html}
 <p id="typewriter-text">Hallo, ich bin <span id="typed-word"></span><span class="cursor">|</span></p>
@@ -78,10 +80,10 @@ Willkommen in meiner kleinen Ecke des Internets. Ich bin diplomierter Gesundheit
 
 [→ Zum Lebenslauf](cv.qmd){.btn .btn-outline-primary}
 
-### Forschung
+### Publikationen
 Meine Forschungsschwerpunkte liegen an der Schnittstelle von Pflegewissenschaft und digitaler Innovation. Zentrale Themen sind dabei Delir, Demenz, sprachsensible Pflegebildung, (virtuelle) Simulation, E-Learning und Künstliche Intelligenz(en) in der Pflege.
 
-[→ Zur Forschung](forschung.qmd){.btn .btn-outline-primary}
+[→ Zu Publikationen](publikationen.qmd){.btn .btn-outline-primary}
 
 ### Vorträge
 Als Referent bin ich regelmäßig auf Kongressen und Tagungen vertreten und halte auf Anfrage Vorträge, Workshops und Seminare in Gesundheitseinrichtungen. Meine Themen reichen von Delir, Demenz, simulationsbasierter Lehre, digitale Tools, KI in der Pflege bis hin zu Grundlagen der Pflegewissenschaft, evidenzbasierter Pflege und Pflegetheorien.

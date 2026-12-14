@@ -1,0 +1,6 @@
+website:
+  announcement:
+    icon: egg-fill
+    dismissable: false
+    type: primary
+    content: "**Frohe Ostern!** Bunte Eier, ein paar Blüten und ein kleiner Hase auf der Seite."

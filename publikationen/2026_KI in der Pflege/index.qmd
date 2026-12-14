@@ -1,0 +1,96 @@
+---
+title: "KI in der Pflege – Potenziale, Herausforderungen und Praxisperspektiven"
+date: 2026-11-09
+reading-time: true
+toc: true
+toc-location: right
+toc-title: "Inhalt"
+image: "2026-kibuch.png"
+description: "Überblick über das Fachbuch: 22 Beiträge zu Grundlagen, Anwendungsfeldern, Bildung, Ethik, Recht, Forschung und Berufspolitik von Künstlicher Intelligenz in der Pflege."
+categories: [2026, Herausgeberwerk, Künstliche Intelligenz]
+---
+
+### Hintergrund
+
+Die Profession Pflege steht an einem Wendepunkt: Künstliche Intelligenz (KI) verspricht Effizienz, Entlastung und neue Erkenntnismöglichkeiten – und berührt zugleich zentrale Dimensionen pflegerischer Praxis wie die Beziehung zum Menschen, die Wahrnehmung von Autonomie, die Bewertung von Risiken und die gerechte Verteilung von Ressourcen. Angesichts des demografischen Wandels, des Fachkräftemangels und der steigenden Komplexität der Versorgung wird KI zunehmend zum Thema, häufig jedoch entlang von Allheilserwartungen oder Bedrohungsnarrativen.
+
+> „Wer nicht am Tisch sitzt, steht auf der Speisekarte." (Geleitwort von Friederike J. S. Thilo)
+
+Das Buch ist aus der Überzeugung entstanden, dass die Pflege eine gemeinsame Sprache und ein fundiertes Verständnis für die Möglichkeiten und Grenzen von KI entwickeln muss und dass sie KI nicht als bloße Anwenderin fremder Logiken, sondern als aktive Mitgestalterin begleiten sollte.
+
+### Ziel
+
+Das Fachbuch ordnet KI konsequent in professionelle, organisationale und normative Zusammenhänge ein, statt sie als isoliertes technisches Instrument zu betrachten. Es will Pflegefachpersonen, Pflegepädagog:innen, Pflegemanager:innen, Pflegeforschende sowie berufspolitische Akteur:innen befähigen, KI reflektiert und verantwortungsvoll mitzugestalten. Leitidee ist, dass die Frage nach Nutzen und Sinnhaftigkeit von KI keine technische, sondern eine fachliche Frage ist.
+
+### Aufbau des Buches
+
+Das Herausgeberwerk umfasst 22 Beiträge und gliedert sich in fünf Teile:
+
+1. Künstliche Intelligenz(en) in der Pflege
+2. Anwendungsfelder von KI in der Pflege
+3. Bildung und Qualifizierung im Kontext von KI
+4. Überlegungen zu Forschung und Implementierung von KI in die Pflege
+5. Fazit und Ausblick
+
+### Inhalte
+
+**Teil 1: Künstliche Intelligenz(en) in der Pflege**
+
+Der erste Teil legt die konzeptionellen und historischen Grundlagen:
+
+- Künstliche Intelligenz(en) in der Pflege – Einleitung, Grundlagen und Begriffsverständnis (Schimböck & Genz)
+- Künstliche Intelligenzen sind kein Neuanfang – Historische Perspektiven auf Pflege, Technik und algorithmische Rationalisierung (Genz & Schimböck)
+- Digitale Transformation und Künstliche Intelligenz in der Pflege: Entwicklungs- und Zukunftsperspektiven (Matusiewicz & Weisshaar)
+
+**Teil 2: Anwendungsfelder von KI in der Pflege**
+
+Der umfangreichste Teil zeigt KI-Anwendungen entlang konkreter Handlungsfelder:
+
+- Anwendungsfelder von KI in der Pflege: Ein Überblick (Seibert)
+- KI-basierte Entscheidungsunterstützung in der Beobachtung und Pflegediagnostik (Sumerauer & Kramer)
+- Robotik und Künstliche Intelligenz in der Pflege (Genz & Schimböck)
+- Künstliche Intelligenz im Pflegeprozess und in der Pflegedokumentation – partizipativ, praxisnah und evidenzbasiert gestalten (Lichtenegger & Libiseller)
+- Intelligente Assistenz durch Multimodalität: Wenn KI sehen, hören und verstehen lernt (Karl & Becker)
+- KI in der Wundversorgung – Von der Bilderkennung zur pflegerischen Entscheidungsunterstützung (Hosters, Tapp-Herrenbrück & Majjouti)
+- Künstliche Intelligenz in der Intensivpflege – Dynamische Risikoerkennung und präventive Strategien (Vater, Kocks & Nydahl)
+- Kommunikation mit Künstlicher Intelligenz im intensivpflegerischen Alltag (Peschel, Neumann-Wagner & Nydahl)
+- Large Language Models als Werkzeug der Pflegeprozessevaluation – Aussichten auf ein Nursing-GPT am Beispiel des Sturzrisikoassessments nach Huhn (Hofstetter, Gangnus & Zawatzki)
+
+**Teil 3: Bildung und Qualifizierung im Kontext von KI**
+
+- Digitale Kompetenzen und Künstliche Intelligenz in der Pflege – Anwendungsorientierte Weiterbildung „Beratende für digitale Gesundheitsversorgung" (Kraft, Zawatzki & Rothmann)
+- Künstliche Intelligenz, reale Ausschlüsse – Professionelle Pflege im Spannungsfeld struktureller Diskriminierung (Hinsche, Tischendorf, Hasseler & Schaal)
+- Künstliche Intelligenz trifft Pflegebildung – Technologische Potenziale und pflegedidaktische Resonanzen (Marchwacka & Steiner)
+
+**Teil 4: Überlegungen zu Forschung und Implementierung von KI in die Pflege**
+
+- Ethische Grundlagen und Herausforderungen beim Einsatz von KI in der Pflege (Hinsche, Tischendorf, Hasseler & Schaal)
+- Rechtliche Rahmenbedingungen und Regulierung von KI in der Pflege (Kind & Hahn)
+- Zwischen Akzeptanz und Bedenken: Pflegepersonal im Umgang mit KI (Sommer & Schmidbauer)
+- Perspektiven von zu Pflegenden auf Künstliche Intelligenz in der Pflege – Mitgestaltende zwischen Wünschen, Sorgen und Akzeptanz (Hentschel, Klemm, Pollak & Preutenborbeck)
+- Von der Forschung zur Praxis – Perspektiven und Visionen einer KI-gestützten Pflege (Wolf-Ostermann & Seibert)
+
+**Teil 5: Fazit und Ausblick**
+
+- Blick in die Zukunft – Künstliche Intelligenz in der Berufspolitik der Pflege (Vogler)
+- Fazit und Ausblick – KI in der Pflege zwischen Erweiterung, Abhängigkeit und professioneller Resilienz (Schimböck & Genz)
+
+### Diskussion
+
+Das Buch entzieht sich einfachen Antworten und vorschneller Zustimmung. Es macht Spannungsfelder sichtbar, die sich nicht rein technisch auflösen lassen: Fragen des Datenschutzes und der Datensicherheit, der Transparenz von Algorithmen und der Vermeidung von Diskriminierung verlangen professionelle Reflexion und verantwortliche Gestaltung. KI gilt dabei nicht als neutrales Werkzeug, sondern als ethisch wirkmächtiger Akteur: Algorithmen können Autonomie stärken oder unterlaufen, Schaden vermeiden oder systematisch reproduzieren, Gerechtigkeit fördern oder bestehende Ungleichheiten verfestigen.
+
+### Schlussfolgerung
+
+Das Buch bietet einen breiten, interprofessionell verankerten Überblick über den Stand von KI in der Pflege – von historischen Perspektiven über konkrete Anwendungsfelder in Intensivpflege, Wundversorgung, Dokumentation und Robotik bis hin zu Bildung, Ethik, Recht, Akzeptanz und Berufspolitik. Es richtet sich an alle, die KI in der Pflege nicht nur anwenden, sondern reflektiert und verantwortungsvoll mitgestalten wollen. Das abschließende Kapitel ordnet die Entwicklung zwischen Erweiterung, Abhängigkeit und professioneller Resilienz ein.
+
+### Publikation
+
+**Schimböck**, F. & Genz, K. (Hrsg.). (2026). *KI in der Pflege: Potenziale, Herausforderungen und Praxisperspektiven*. Springer. https://doi.org/10.1007/978-3-662-73432-2
+
+```{=html}
+<span class="__dimensions_badge_embed__"
+      data-doi="10.1007/978-3-662-73432-2"
+      data-style="large_rectangle">
+</span>
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+```

@@ -1,0 +1,6 @@
+website:
+  announcement:
+    icon: gift-fill
+    dismissable: false
+    type: primary
+    content: "**Ho ho ho:** Frohe Weihnachten und einen guten Rutsch ins neue Jahr!"

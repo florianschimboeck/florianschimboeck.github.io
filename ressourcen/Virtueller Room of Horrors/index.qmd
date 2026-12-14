@@ -101,7 +101,7 @@ Ist die Virtual Tour fertiggestellt, sollten Sie diese ausgiebig testen. Bewegen
 function loadLumi() {
   // Erst src setzen, dann anzeigen
   var iframe = document.getElementById('lumi-frame');
-  iframe.src = 'https://app.lumi.education/api/v1/run/6gcyX6/embed';
+  iframe.src = 'https://app.lumi.education/api/v1/run/io1SBe/embed';
   
   document.getElementById('lumi-placeholder').style.display = 'none';
   document.getElementById('lumi-iframe').style.display = 'block';
